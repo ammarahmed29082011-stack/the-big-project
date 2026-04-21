@@ -1,0 +1,17 @@
+.box{
+    margin-top: 50px;
+}
+.thing{
+    border-radius: 40px;
+    background-color: gainsboro;
+}
+.f1{
+    border-radius: 30px;
+    border-width: 3px;
+    border-color: black;
+    color: black;
+}
+.f1:hover{
+    color: gainsboro;
+    background-color: black;
+}

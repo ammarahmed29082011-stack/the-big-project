@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-dark">
+
+
+
+    <main class="box w-75  mx-auto">
+        <section class="thing  p-3 ">
+
+            <div class="inputs-form mb-2">
+                <label class="form-label" for="productName">productName:</label>
+                <input oninput="regexName()" id="productName" type="text" class="form-control" placeholder="productName">
+                <p id="messageName" class="alert alert-danger d-none my-2">Please,Enter a right name with first leter capital</p>
+            </div>
+
+            <div class="inputs-form mb-2">
+                <label class="form-label" for="productPrice">productPrice:</label>
+                <input  oninput="regexPrice()"  id="productPrice" type="number" class="form-control" placeholder="productPrice" >
+                <p id="messagePrice" class="alert alert-danger d-none my-2">Please,the first number should not be Zero</p>
+            </div>
+
+                     <div class="inputs-form mb-2">
+                <label class="form-label" for="productCategory">productCategory:</label>
+                <input oninput="regexCat()" id="productCategory" type="text" class="form-control" placeholder="productCategory">
+                <p id="messageCat" class="alert alert-danger d-none my-2">Do not put symbols</p>    
+            </div>
+
+            <div class="inputs-form mb-2">
+                <label class="form-label" for="productDescription">productDescription:</label>
+                <input oninput="regexDes()" id="productDescription" class="form-control" placeholder="productDescription"> </textarea>
+                <p id="messageDes" class="alert alert-danger d-none my-2">Enter any thing</p> 
+            </div>
+
+            <button class="f1 btn  w-100" id="addBtn" onclick="addProduct()">Add Product</button>
+            <button class="f1 btn  w-100 d-none" id="updateBtn" onclick="updateProduct()">Update Product</button>
+        </section>
+
+
+
+        <input type="text" id="searchInput" class="form-control my-4 w-75 mx-auto" placeholder="search..." oninput="searchProduct()">
+
+
+
+        <section>
+            <table class="table table-dark table-hover">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>category</th>
+                        <th>description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tableData">
+                
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="./script.js"></script>
+</body>
+</html>
